@@ -13,6 +13,9 @@ and what you enjoy outside of work.
 | Project | What changed | Status |
 | --- | --- | --- |
 | Advanced Reboot for Windows 10/11 | [AR-For-Windows](https://github.com/mcbennet-coder/AR-For-Windows) | Ready |
+| ms-gamingoverlay Fix | [ms-gamingoverlay-Fix](https://github.com/mcbennet-coder/ms-gamingoverlay-Fix) | Ready |
+| everyweek-systemservice | [EWSS](https://github.com/mcbennet-coder/everyweek-systemservice) | Ready |
+| KVM-CP | [KVM-CP](https://github.com/mcbennet-coder/kvm-cp) | Archived |
 
 ## Contact
 
