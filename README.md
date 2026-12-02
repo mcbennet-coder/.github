@@ -4,8 +4,10 @@
 19-year-old programmer from Perm, Russia, working toward a **junior DevOps engineer** role.
 
 ## About me
-I got into tech through [how you started, e.g. automating things on Windows/Linux]
-and enjoy enjoy digging into system problems and finding fixes, like my ms-gamingoverlay fix. Outside of code, I read books and collect banknotes and coins from around the world.
+I got my start in tech at the age of 11, when I began setting up Windows and Linux
+in virtual machines at school. Since then, I've been hooked on digging into system
+problems and finding fixes, like my ms-gamingoverlay fix. Outside of code, I read
+books and collect banknotes and coins from around the world.
 
 ## Skills
 - **Scripting:** Bash, PowerShell, Python, Batch
