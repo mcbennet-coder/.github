@@ -5,7 +5,7 @@
 
 ## About me
 I got into tech through [how you started, e.g. automating things on Windows/Linux]
-and enjoy [what you like about it]. Outside of code I [hobbies].
+and enjoy enjoy digging into system problems and finding fixes, like my ms-gamingoverlay fix. Outside of code, I read books and collect banknotes and coins from around the world.
 
 ## Skills
 - **Scripting:** Bash, PowerShell, Python, Batch
