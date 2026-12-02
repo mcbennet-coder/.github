@@ -16,7 +16,7 @@ books and collect banknotes and coins from around the world.
 ## Projects
 | Project | What it does | Status |
 | --- | --- | --- |
-| [AR-For-Windows](https://github.com/mcbennet-coder/AR-For-Windows) | [One-line description] | ✅ Ready |
+| [AR-For-Windows](https://github.com/mcbennet-coder/AR-For-Windows) | [A utility for rebooting into UEFI, Boot Menu, Safe Mode (CLI), and performing a normal restart.] | ✅ Ready |
 | [ms-gamingoverlay-Fix](https://github.com/mcbennet-coder/ms-gamingoverlay-Fix) | [One-line description] | ✅ Ready |
 | [EWSS](https://github.com/mcbennet-coder/everyweek-systemservice) | [One-line description] | ✅ Ready |
 | [KVM-CP](https://github.com/mcbennet-coder/kvm-cp) | [One-line description] | 📦 Archived |
