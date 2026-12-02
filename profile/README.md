@@ -15,7 +15,7 @@ books and collect banknotes and coins from around the world.
 
 ## Projects
 | Project | What it does | Status |
-| --- | --- | --- |
+| :----- | :----- | :---------------- |
 | [AR-For-Windows](https://github.com/mcbennet-coder/AR-For-Windows) | A utility for rebooting into UEFI, Boot Menu, Safe Mode (CLI), and performing a normal restart. | ✅ Ready |
 | [ms-gamingoverlay-Fix](https://github.com/mcbennet-coder/ms-gamingoverlay-Fix) | A small registry tweak for Windows 10 LTSC that silences the annoying ms-gamingoverlay search-overlay banner. | ✅ Ready |
 | [EWSS](https://github.com/mcbennet-coder/everyweek-systemservice) | Simple, reliable bash script for regular (weekly) system update on Debian/Ubuntu/Mint-based Linux distributions. | ✅ Ready |
