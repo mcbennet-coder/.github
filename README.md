@@ -1,22 +1,23 @@
-# Kirill Axenov · Kevin McBennet · mcbennet-coder
+# Hi, I'm Kevin McBennet 👋
+*(Kirill Axenov · mcbennet-coder)*
 
-*An enthusiast programmer living in Russia, the city of Perm. I am 19 years old and strive to become a DevOps engineer.*
+19-year-old programmer from Perm, Russia, working toward a **junior DevOps engineer** role.
 
 ## About me
+I got into tech through [how you started, e.g. automating things on Windows/Linux]
+and enjoy [what you like about it]. Outside of code I [hobbies].
 
-My name is **Kevin McBennet**, and online I go by **mcbennet-coder**.
-I code in Bash, Batch, PowerShell, Python. Lately I have been working on stay junior DevOps.
+## Skills
+- **Scripting:** Bash, PowerShell, Python, Batch
+- **Learning:** [Linux administration, Docker, Git workflows, CI/CD, ...]
 
-**A bit more:** 2-3 sentences about where you're from, how you got into this field,
-and what you enjoy outside of work.
-
-| Project | Links on repository | Status |
+## Projects
+| Project | What it does | Status |
 | --- | --- | --- |
-| Advanced Reboot for Windows 10/11 | [AR-For-Windows](https://github.com/mcbennet-coder/AR-For-Windows) | Ready |
-| ms-gamingoverlay Fix | [ms-gamingoverlay-Fix](https://github.com/mcbennet-coder/ms-gamingoverlay-Fix) | Ready |
-| everyweek-systemservice | [EWSS](https://github.com/mcbennet-coder/everyweek-systemservice) | Ready |
-| KVM-CP | [KVM-CP](https://github.com/mcbennet-coder/kvm-cp) | Archived |
+| [AR-For-Windows](https://github.com/mcbennet-coder/AR-For-Windows) | [One-line description] | ✅ Ready |
+| [ms-gamingoverlay-Fix](https://github.com/mcbennet-coder/ms-gamingoverlay-Fix) | [One-line description] | ✅ Ready |
+| [EWSS](https://github.com/mcbennet-coder/everyweek-systemservice) | [One-line description] | ✅ Ready |
+| [KVM-CP](https://github.com/mcbennet-coder/kvm-cp) | [One-line description] | 📦 Archived |
 
 ## Contact
-
-[Telegram](https://t.me/worstparff1n) · [GitHub](https://github.com/mcbennet-coder) · [Email](mailto:xwayscontact0@gmail.com)
+[Telegram](https://t.me/worstparff1n) · [GitHub](https://github.com/mcbennet-coder)
