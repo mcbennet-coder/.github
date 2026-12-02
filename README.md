@@ -1,6 +1,6 @@
 # Kirill Axenov · Kevin McBennet · mcbennet-coder
 
-*One line about yourself: who you are and what you do.*
+*An enthusiast programmer living in Russia, the city of Perm. I am 19 years old and strive to become a DevOps engineer.*
 
 ## About me
 
