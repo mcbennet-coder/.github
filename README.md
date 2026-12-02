@@ -10,7 +10,7 @@ I code in Bash, Batch, PowerShell, Python. Lately I have been working on stay ju
 **A bit more:** 2-3 sentences about where you're from, how you got into this field,
 and what you enjoy outside of work.
 
-| Project | What changed | Status |
+| Project | Links | Status |
 | --- | --- | --- |
 | Advanced Reboot for Windows 10/11 | [AR-For-Windows](https://github.com/mcbennet-coder/AR-For-Windows) | Ready |
 | ms-gamingoverlay Fix | [ms-gamingoverlay-Fix](https://github.com/mcbennet-coder/ms-gamingoverlay-Fix) | Ready |
