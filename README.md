@@ -12,7 +12,7 @@ and what you enjoy outside of work.
 
 | Project | What changed | Status |
 | --- | --- | --- |
-| Advanced Reboot for Windows 10/11 | [PR_TITLE](https://github.com/mcbennet-coder/AR-For-Windows) | Ready |
+| Advanced Reboot for Windows 10/11 | [AR-For-Windows](https://github.com/mcbennet-coder/AR-For-Windows) | Ready |
 
 ## Contact
 
