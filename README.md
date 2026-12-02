@@ -1,20 +1,19 @@
-# FIRST LAST · aka NICKNAME
+# Kirill Axenov · Kevin McBennet · mcbennet-coder
 
 *One line about yourself: who you are and what you do.*
 
 ## About me
 
-My name is **FIRST NAME**, and online I go by **NICKNAME**.
-I build YOUR_SPECIALTY. Lately I have been working on CURRENT_FOCUS.
+My name is **Kevin McBennet**, and online I go by **mcbennet-coder**.
+I code in Bash, Batch, PowerShell, Python. Lately I have been working on stay junior DevOps.
 
 **A bit more:** 2-3 sentences about where you're from, how you got into this field,
 and what you enjoy outside of work.
 
-## Selected work
-
-- [FIRST_PROJECT](https://github.com/NICKNAME/repository) - what it does and who it helps.
-- [SECOND_PROJECT](https://github.com/NICKNAME/repository) - one design decision worth discussing.
+| Project | What changed | Status |
+| --- | --- | --- |
+| Advanced Reboot for Windows 10/11 | [PR_TITLE](https://github.com/mcbennet-coder/AR-For-Windows) | Ready |
 
 ## Contact
 
-[Website](https://example.com) · [GitHub](https://github.com/NICKNAME) · [Email](mailto:you@example.com)
+[Telegram](https://t.me/worstparff1n) · [GitHub](https://github.com/mcbennet-coder) · [Email](mailto:xwayscontact0@gmail.com)
