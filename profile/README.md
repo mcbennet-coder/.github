@@ -11,7 +11,7 @@ books and collect banknotes and coins from around the world.
 
 ## Skills
 - **Scripting:** Bash, PowerShell, Python, Batch
-- **Learning:** [Linux administration, Docker, Git workflows, CI/CD, ...]
+- **Learning:** Linux administration, Docker, Git workflows, CI/CD, ...
 
 ## Projects
 | Project | What it does | Status |
